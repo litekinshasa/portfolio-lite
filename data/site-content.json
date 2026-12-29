@@ -1,0 +1,87 @@
+{
+  "organization": {
+    "name": "LITE",
+    "fullName": "Laboratoire d'Innovation Technologique et Entrepreneuriale",
+    "tagline": "Innover aujourd'hui, transformer demain.",
+    "location": "Kinshasa, République démocratique du Congo",
+    "email": "",
+    "phone": "",
+    "address": "",
+    "website": "",
+    "vision": "Contribuer à un environnement dans lequel la technologie, la connaissance et l'esprit entrepreneurial deviennent des leviers de développement, de transformation et de création de valeur.",
+    "mission": "Développer les compétences, encourager la recherche, concevoir des solutions numériques utiles et accompagner les initiatives entrepreneuriales.",
+    "social": { "linkedin": "", "facebook": "", "instagram": "", "youtube": "" }
+  },
+  "expertise": [
+    {
+      "slug": "formation", "icon": "↗", "title": "Formation & compétences",
+      "short": "Développer des compétences technologiques et entrepreneuriales ancrées dans la pratique.",
+      "problems": "Les outils et les usages numériques évoluent vite, tandis que les équipes ont besoin de compétences adaptées à leurs objectifs.",
+      "solutions": "Des parcours de formation et de renforcement des compétences à construire selon le public et les besoins identifiés.",
+      "audience": "Apprenants, professionnels, organisations et porteurs de projets.",
+      "process": ["Préciser les objectifs et le public", "Définir un parcours adapté", "Organiser la formation", "Recueillir les retours et faire évoluer le contenu"]
+    },
+    {
+      "slug": "recherche-innovation", "icon": "✳", "title": "Recherche & innovation",
+      "short": "Explorer, expérimenter et transformer les questions réelles en pistes de solutions.",
+      "problems": "Une idée ou un besoin technologique nécessite souvent exploration, analyse et expérimentation avant d'orienter une décision.",
+      "solutions": "Une démarche de recherche et d'expérimentation proportionnée au contexte, avec des hypothèses et des résultats documentés.",
+      "audience": "Institutions, entreprises, équipes de recherche et entrepreneurs.",
+      "process": ["Explorer le contexte", "Formuler les questions", "Expérimenter des pistes", "Partager les enseignements"]
+    },
+    {
+      "slug": "developpement", "icon": "⌘", "title": "Développement informatique",
+      "short": "Concevoir des logiciels et des applications à partir de besoins clairement définis.",
+      "problems": "Les processus manuels et les outils dispersés rendent certaines opérations difficiles à suivre et à faire évoluer.",
+      "solutions": "Étudier, concevoir et développer des solutions informatiques adaptées au besoin confirmé, avec une portée définie avec le client.",
+      "audience": "Entreprises, institutions, établissements et entrepreneurs.",
+      "process": ["Comprendre les besoins", "Définir le périmètre", "Concevoir et développer", "Accompagner les essais et la mise en œuvre"]
+    },
+    {
+      "slug": "solutions-numeriques", "icon": "◈", "title": "Solutions numériques",
+      "short": "Faire du numérique un levier de gestion, de service et de transformation.",
+      "problems": "Des outils qui ne correspondent pas aux usages peuvent compliquer le travail au lieu de le simplifier.",
+      "solutions": "Des solutions numériques pensées autour des utilisateurs, de leurs opérations et des objectifs recherchés.",
+      "audience": "Organisations, écoles, entreprises et porteurs de projets.",
+      "process": ["Observer les usages", "Identifier les priorités", "Évaluer les solutions possibles", "Préparer une mise en œuvre adaptée"]
+    },
+    {
+      "slug": "prestations-informatiques", "icon": "⌁", "title": "Prestations informatiques",
+      "short": "Accompagner les besoins informatiques et numériques des organisations.",
+      "problems": "Les organisations ont besoin d'un appui adapté pour clarifier leurs enjeux informatiques et leurs prochaines étapes.",
+      "solutions": "Des prestations définies au cas par cas après échange sur le contexte, les objectifs et les ressources disponibles.",
+      "audience": "Entreprises, institutions, associations et établissements.",
+      "process": ["Qualifier la demande", "Proposer un périmètre clair", "Réaliser l'intervention convenue", "Faire le point sur les suites possibles"]
+    },
+    {
+      "slug": "entrepreneuriat", "icon": "↗", "title": "Entrepreneuriat & projets",
+      "short": "Accompagner l'émergence et le développement de projets technologiques.",
+      "problems": "Passer d'une idée à un projet demande de mieux comprendre le besoin, les bénéficiaires et les options à tester.",
+      "solutions": "Un accompagnement adapté à la maturité du projet, de la clarification initiale à l'expérimentation.",
+      "audience": "Entrepreneurs, équipes projet, étudiants et innovateurs.",
+      "process": ["Clarifier l'idée et le besoin", "Comprendre les bénéficiaires", "Explorer et tester des pistes", "Définir les prochaines étapes"]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "school-management",
+      "title": "School Management",
+      "type": "Solution numérique",
+      "category": "solution",
+      "status": "Présentation à compléter",
+      "summary": "Une solution numérique destinée à accompagner la gestion des établissements scolaires.",
+      "description": "School Management est une initiative du LITE orientée vers la gestion scolaire. Les informations détaillées sur son périmètre, son avancement et sa disponibilité restent à confirmer par l'équipe.",
+      "challenges": ["Les informations scolaires peuvent être difficiles à centraliser.", "Les établissements ont besoin d'outils adaptés à leurs pratiques et à leurs ressources.", "La gestion des activités scolaires demande une meilleure lisibilité des processus."],
+      "benefits": ["Une démarche centrée sur les besoins des établissements.", "Une solution à présenter et à évaluer selon le contexte.", "Un échange direct pour préciser le périmètre et les prochaines étapes."],
+      "features": [],
+      "screenshots": [],
+      "technologies": [],
+      "demoUrl": ""
+    }
+  ],
+  "formations": [],
+  "articles": [],
+  "team": [],
+  "partners": [],
+  "events": []
+}
